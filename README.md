@@ -10,7 +10,7 @@ I'm **Badis**, a Software Developer from Paris with more than 8+ years experienc
 
 </br>
 
-Ever since I joined GitHub **8** years ago, I pushed **2157** commits, opened **4** issues, submitted **41** pull requests and received **634** stars across **24** personal projects.
+Ever since I joined GitHub **8** years ago, I pushed **2157** commits, opened **5** issues, submitted **49** pull requests and received **643** stars across **24** personal projects.
 
 <!--  and contributed to **1** public repositories. -->
 
